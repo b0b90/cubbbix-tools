@@ -16,6 +16,12 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 
 ---
 
+## 🎉 November 2026 Catalog Refresh
+
+> **Every built tool is now listed.** This refresh added the 105 admin-listed tools that were missing from this list, including the new Islamic Tools and Saudi & Gulf Tools sections, bringing the list to 699 unique cubbbix.com links. All 186 tools in the site catalog now appear here.
+
+---
+
 ## 🎉 500+ Tools Milestone — October 2026
 
 > **We've crossed 500+ free tools and utilities.** October added a full family of 36 JPEG XL (.jxl) and JPEG 2000 (.jp2) converters — rebuilt as browsers restored support for the formats — plus six new Chinese learning quizzes and a country language finder. All 300 classic tools were also refreshed with richer guides and FAQs.
@@ -49,10 +55,12 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 - [Health & Fitness](#health-fitness)
 - [Home & Garden](#home-garden)
 - [Image Tools](#image-tools)
+- [Islamic Tools](#islamic-tools)
 - [Math Tools](#math-tools)
 - [Media Tools](#media-tools)
 - [Productivity](#productivity)
 - [Ramadan](#ramadan)
+- [Saudi & Gulf Tools](#saudi-gulf-tools)
 - [SEO Tools](#seo-tools)
 - [Sikhism](#sikhism)
 - [Social Media Tools](#social-media-tools)
@@ -125,6 +133,9 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 - [Conduit Fill Calculator (NEC Wire & Pipe Fill Chart)](https://cubbbix.com/conduit-fill-calculator/) — Free NEC Chapter 9 conduit fill calculator & wire capacity chart. Calculate minimum conduit size, maximum wire fill percentage for EMT, PVC Sch 40/80, RMC, IMC, FMC, and LFMC raceways.
 - [Pythagorean Theorem Calculator (Hypotenuse & Leg Solver)](https://cubbbix.com/pythagorean-theorem-calculator/) — Free online Pythagorean theorem calculator & hypotenuse formula solver. Calculate the hypotenuse c = √(a² + b²) or missing leg with exact radicals, step-by-step algebra, area, angles, and SVG
 - [Raosoft Sample Size Calculator](https://cubbbix.com/raosoft-sample-size-calculator/) — Calculate survey sample size using the official Raosoft formula. Free online Raosoft calculator for margin of error, confidence level (90%, 95%, 99%), and population size.
+- [Binary Converter — Decimal, Hex, Two's Complement & Subnet Calculator](https://cubbbix.com/binary-converter/) — Free online binary converter. Convert binary to decimal, decimal to binary, hex, octal, signed negative numbers (-4, -7 in two's complement), and IPv4 subnet to binary with step-by-step proofs.
+- [Meters to Feet Converter (m to ft) — Height & Track Marks Calculator](https://cubbbix.com/meters-to-feet/) — Free online meters to feet converter. Convert m to ft and inches, calculate height (5'11" in meters), track and field marks, and get answers to 1m, 2m, and 3m comparisons.
+- [Working Days Calculator](https://cubbbix.com/working-days-calculator/) — Count working days between two dates or add working days to a date, skipping weekends and holidays you list. Saturday-Sunday, Friday-Saturday and Sharjah presets.
 ---
 
 ## Career Tools
@@ -217,6 +228,40 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 - [Chat GBT Typo Portal](https://cubbbix.com/chat-gbt/) — Searched for Chat GBT instead of ChatGPT? Welcome to the Chat GBT typo club! Millions make this mistake. Access real ChatGPT or explore
 - [Discord Bio Templates](https://cubbbix.com/discord-bio-template/) — Free aesthetic Discord bio templates, cute About Me ideas, and copy-paste Discord bios. 150+ aesthetic, anime, gaming, minimalist, funny, and duo Discord bio layouts with live Discord profile
 - [XSD to XML Converter Online](https://cubbbix.com/xsd-to-xml-converter/) — Free XSD to XML converter online. Generate sample XML instances from XML Schema Definition (XSD) files instantly in your browser.
+- [A2UI Express Converter](https://cubbbix.com/a2ui-express-converter/) — Convert A2UI Express to A2UI v1.0 JSON and back in your browser, compare token savings, and validate against the Basic Catalog. Nothing is uploaded.
+- [Agent Skill Inspector](https://cubbbix.com/agent-skill-inspector/) — Drop in an agent skill zip and get a score, security scan, token cost estimate and compatibility check for Claude, Codex, Copilot and Cursor. Everything runs in your browser, nothing is uploaded.
+- [AI Agent Discoverability Checker — ARD, ard.json & MCP Catalog Audit](https://cubbbix.com/ai-agent-discoverability-checker/) — Enter a domain and audit its ARD presence in the spec resolution order: ard.json, legacy ai-catalog.json, rel=ard link tag, Agentmap and catalog quality. Scored to 100 with fixes.
+- [ARD Catalog Generator — Create ard.json & ai-catalog.json for AI Agent Discovery](https://cubbbix.com/ai-catalog-generator/) — Build a v0.91 ARD catalog visually: MCP servers, A2A agents and skills with URN identifiers and representative queries, plus MCP/A2A import and dual-path ai-catalog.json output.
+- [ARD Catalog Validator — Check ard.json & ai-catalog.json Against ARD v0.91](https://cubbbix.com/ai-catalog-validator/) — Validate an ARD catalog against the v0.91 rules: identifiers, media types, exactly-one url/data, representative queries and trust-manifest domain binding, with a registry viewer and URN generator.
+- [CSS Anchor Position Generator — Visual Tooltip & Popover Positioning](https://cubbbix.com/anchor-position-generator/) — Build CSS anchor positioning visually: place a tooltip or popover around an anchor element, adjust the gap, and copy clean modern CSS. Live preview uses the real API.
+- [bfcache Checker — Test Back-Forward Cache & Fix Unload Listeners](https://cubbbix.com/bfcache-checker/) — Run a real back-forward cache test with blocker reasons in plain words, and audit code for unload, beforeunload and sync-XHR with modern replacements.
+- [Compare Spreadsheets](https://cubbbix.com/compare-spreadsheets/) — Compare two spreadsheet exports cell by cell in your browser: changed cells, added rows and removed rows, by position or by key column. Nothing uploaded.
+- [Compression Dictionary Readiness Checker](https://cubbbix.com/compression-dictionary-readiness-checker/) — Check any website for Compression Dictionary Transport readiness: dictionary links, Use-As-Dictionary, Vary headers, Brotli, Zstandard, DCB and DCZ, plus CSP. Free, no sign-up.
+- [CSS calc() Validator — Check Types, Division & Spacing Errors](https://cubbbix.com/css-calc-validator/) — Validate calc(), min(), max() and clamp() expressions against the real CSS type rules: unit compatibility, typed division, the +/- whitespace trap and division by zero.
+- [CSS Random Generator — random() Lab, Particles & Fallback CSS](https://cubbbix.com/css-random-generator/) — Randomize position, rotation, size, opacity, animation delays and particle fields with the native CSS random() function (Chrome 156). Live preview, sharing keys, and baked fallback CSS.
+- [Responsive CSS Formula Generator — Viewport-to-Property calc() Builder](https://cubbbix.com/css-responsive-formula-generator/) — Build the normalize-map-clamp CSS pattern visually: viewport or container width in, opacity/rotation/font-size out, with live preview and copyable typed-arithmetic CSS.
+- [CSS Typed Arithmetic Playground — Test calc() Unit Division Live](https://cubbbix.com/css-typed-arithmetic/) — Test CSS typed arithmetic in your browser: does calc() divide units (100vw / 1px) here? Live probes plus a playground that applies typed expressions to real properties.
+- [CSS Unit Division Calculator — Ratios, Cancellation & Conversion](https://cubbbix.com/css-unit-division-calculator/) — Divide any two CSS values and see the typed-arithmetic result: same-type units cancel into a unitless ratio, mixed types are explained, plus a context-aware unit converter.
+- [CSV Cleaner](https://cubbbix.com/csv-cleaner/) — Tidy a messy CSV in your browser: trim cells, drop blank rows, remove duplicate rows and empty columns. RFC 4180 parsing, nothing uploaded.
+- [CSV Merge & Join](https://cubbbix.com/csv-merge-join/) — Combine two CSV exports in your browser: stack rows by header name, or join on a shared key column with left and inner joins. Nothing uploaded.
+- [Spreadsheet to Contacts](https://cubbbix.com/csv-to-vcf/) — Turn a CSV list of names and phone numbers into a phone-ready .vcf file: proper RFC 4180 parsing, column mapping, vCard 3.0 output, in your browser.
+- [Email Verification Protocol Checker — Test Browser EVP Support](https://cubbbix.com/email-verification-protocol-checker/) — Check whether your browser can run the Email Verification Protocol: Chromium build, HTTPS, WebCrypto and FedCM, plus a live EVP form and a provider domain check.
+- [Email Verification Token Decoder — Decode SD-JWT EVP Tokens](https://cubbbix.com/email-verification-token-decoder/) — Paste an Email Verification Protocol token and decode it locally: issuer JWT claims, selective disclosures and the key binding JWT, explained claim by claim.
+- [EPUB to Text](https://cubbbix.com/epub-to-text/) — Extract text and chapters out of an EPUB ebook locally: container to package to spine order, chapter by chapter, in your browser. Nothing is uploaded.
+- [EVP Configuration Generator — Verifier Form & Issuer DNS Setup](https://cubbbix.com/evp-configuration-generator/) — Generate the Email Verification Protocol integration: the verifier HTML form and server checklist, plus the issuer DNS TXT record and .well-known metadata JSON.
+- [EVP Domain Checker — _email-verification DNS & Issuer Lookup](https://cubbbix.com/evp-domain-checker/) — Check whether an email domain publishes the Email Verification Protocol: the _email-verification DNS TXT record, issuer metadata and JWKS signing keys.
+- [EVP Token Validator — Verify SD-JWT Email Verification Tokens](https://cubbbix.com/evp-token-validator/) — Validate an Email Verification Protocol token end to end: claims, expiry, audience, nonce, sd_hash, key binding signature and the issuer JWKS signature.
+- [HDR Display Test — Check If Your Screen Supports HDR & Wide Gamut](https://cubbbix.com/hdr-display-test/) — Test your display for HDR support, wide color gamut (Display-P3, Rec. 2020) and color depth, with visual test patterns. Runs in your browser.
+- [HTML-in-Canvas Generator — HTML to Native Canvas in Chrome 157, Free](https://cubbbix.com/html-in-canvas-generator/) — Paste HTML and CSS, preview it with the native HTML-in-Canvas API in Chrome 157, and copy minimal drawElementImage code with a Firefox and Safari fallback. No uploads, no sign-up.
+- [PowerPoint to Text](https://cubbbix.com/pptx-to-text/) — Extract slides, order and presenter notes from a .pptx file: unzip in your browser, read the slide XML, and download plain text. Nothing is uploaded.
+- [Sandbox Kit Permission Inspector](https://cubbbix.com/sandbox-kit-permission-inspector/) — Paste a Docker Sandbox Kit descriptor and see what it can access: network, credentials, host mounts and lifecycle commands, with a risk score and plain words explanations. Parsed locally in your browser.
+- [SPA Soft Navigation Checker — Measure SPA Route Performance & INP](https://cubbbix.com/soft-navigation-checker/) — Check soft-navigation support in your browser, watch a demo SPA log route changes with paint timing, and copy an instrumentation snippet for your own app.
+- [Contacts to Spreadsheet](https://cubbbix.com/vcf-to-csv/) — Turn a .vcf contact export into a clean, searchable CSV: one row per contact, names, phones, emails, organisations and addresses, in your browser.
+- [View Transition Generator — CSS Page Transition Effects with Code](https://cubbbix.com/view-transition-generator/) — Generate View Transitions API effects visually: fade, slide, scale and flip between page states, tune duration, preview live and copy ready CSS and JavaScript.
+- [WebGPU Test — GPU Support Checker, Adapter Info & Benchmark](https://cubbbix.com/webgpu-test/) — Check WebGPU support on your device: GPU adapter, vendor, features and limits, plus a real WGSL compute benchmark. Runs 100% in your browser.
+- [WebNN Test — Check NPU & Browser AI Support Online](https://cubbbix.com/webnn-test/) — Test whether your browser can run AI on your own hardware with WebNN. Live-probes CPU, GPU and NPU contexts and runs a real on-device inference. Nothing is uploaded.
+- [WGSL Validator — Validate WebGPU Shaders with Real Compiler Errors](https://cubbbix.com/wgsl-validator/) — Paste WGSL shader code and validate it with the real WebGPU compiler in your browser. Exact errors and warnings with line numbers. Nothing is uploaded.
+- [Excel to CSV / JSON](https://cubbbix.com/xlsx-to-csv-json/) — Extract data tables out of an .xlsx spreadsheet privately: pick a sheet, preview it, and download CSV or JSON. Nothing is uploaded.
 ---
 
 ## Education
@@ -294,6 +339,14 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 - [Norsk & Dansk Julekalender](https://cubbbix.com/julekalender/) — Interaktiv norsk og dansk julekalender med 24 desember-luker, nedtelling til julaften og komplett kalender for offentlige helligdager (røde dager) i Norge og Danmark.
 - [Professional Personality Index (Big Five / OCEAN)](https://cubbbix.com/personality-test/) — Discover your personality type instantly. Free quiz, shareable results, and optional verifiable badge to showcase your traits.
 - [Texas Drivers License Practice Test](https://cubbbix.com/texas-driving-test/) — Take our free Texas drivers license practice test for the DPS written exam. 36 handbook-style questions on right-of-way, road signs, and traffic laws with instant pass/fail score.
+- [Arabic Handwriting Sheets](https://cubbbix.com/arabic-handwriting-sheets/) — Printable Arabic handwriting tracing sheets: pick letters, sizes and rows, trace the faint letters, and learn all four forms of each letter with a starter word.
+- [Arabic Number to Words (Tafqeet)](https://cubbbix.com/arabic-number-to-words/) — Spell an amount in Arabic words (tafqeet) for cheques and invoices: gender agreement, units before tens, and your currency, from riyals to dollars.
+- [Arabic Poetry Meters](https://cubbbix.com/arabic-poetry-meters/) — The 16 classical Arabic poetry metres (buhur) with their feet, from al-Tawil to al-Mutadarik, plus a verse formatter that lays your bayt out as sadr and ajuz.
+- [Arabic Verb Conjugator](https://cubbbix.com/arabic-verb-conjugator/) — Conjugate Form I Arabic verbs in the past, present and imperative: sound verbs from any three-letter root, plus ready-made hollow (قال) and defective (دعا) tables.
+- [Make a Blooket — Free Blooket Quiz Creator & CSV Generator](https://cubbbix.com/make-a-blooket/) — Create custom Blooket question sets instantly for free. Convert notes, text, and Quizlet flashcards into official Blooket CSV spreadsheet format. No login required.
+- [Texas Driving Laws Test - DWI, Speed, Belts & Penalties](https://cubbbix.com/texas-driving-laws-test/) — Twelve questions on Texas driving law by the numbers: the 0.08 limit, first-offense DWI penalties, implied consent, seat belts, child seats, speed limits and 30/60/25 insurance. Free, with explanations.
+- [Texas Right-of-Way Test - Who Goes First? Practice Questions](https://cubbbix.com/texas-right-of-way-test/) — Twelve judgment questions on Texas right-of-way: four-way stops, left turns, school buses, emergency vehicles, pedestrians and trains. Free practice with an explanation for every answer.
+- [Texas Road Signs Test - Shapes, Colors & Meanings Practice](https://cubbbix.com/texas-road-signs-test/) — Twelve questions on the road signs Texas tests hardest: the shape code, the color code, warning vs regulatory signs and pavement markings. Free, instant feedback with explanations.
 ---
 
 ## Entertainment Tools
@@ -342,6 +395,12 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 
 - [Hitung Jumlah Hari Berlalu](https://cubbbix.com/id/date-calculator/) — Kalkulator tanggal online gratis untuk hitung jumlah hari berlalu, selisih dua tanggal, hitung mundur, serta tambah atau kurang hari, bulan, dan tahun.
 - [UK Salary Calculator 2026/27](https://cubbbix.com/uk-salary-calculator/) — Calculate your take-home pay after income tax, National Insurance, student loans and pension with our free UK salary calculator for 2026/27. Instant net pay breakdown.
+- [13th Month Pay Calculator — Philippines DOLE Computation Tool](https://cubbbix.com/13th-month-pay-calculator/) — Calculate your Philippine 13th month pay instantly per DOLE rules and Presidential Decree 851. Supports prorated resigned/mid-year computations, salary raises, and TRAIN law tax exemption.
+- [Calcolo Stipendio Netto 2026 — Dal Lordo al Netto con Nuovo Cuneo Fiscale](https://cubbbix.com/calcolo-stipendio-netto/) — Calcola lo stipendio netto mensile e annuale dal lordo (RAL). Aggiornato con la Legge di Bilancio 2025/2026, 3 scaglioni IRPEF, nuovo taglio cuneo e detrazioni.
+- [Chiffre en Lettre [€] — Convertisseur & Écriture de Chèque](https://cubbbix.com/fr/chiffre-en-lettre/) — Convertir un chiffre en toutes lettres en français selon la réforme 1990 ou l'orthographe traditionnelle. Remplissage automatique de chèque bancaire (Art. L. 131-10) et variantes suisse / belge.
+- [Italy Salary Calculator 2026 — Gross to Net Pay (RAL to Netto)](https://cubbbix.com/italy-salary-calculator/) — Calculate Italian net salary from gross annual pay (RAL) or monthly gross. Updated for 2025/2026 Italian tax reform, 3 IRPEF tax brackets, tax wedge relief & regional taxes.
+- [Minimum Wage by State 2026–2027 — Full US Table](https://cubbbix.com/minimum-wage-by-state/) — Full US minimum wage table: federal rate, all 50 states and DC with 2026 rates, officially announced 2027 rates, effective dates and latest changes.
+- [Numbers to Words Converter — Free Check Amount Generator](https://cubbbix.com/numbers-to-words/) — Convert any number to words in US / UK English. Generate legal check lines (UCC § 3-114), currency formats (USD, EUR, GBP), ordinals, Title Case, and copy instantly.
 ---
 
 ## Health & Fitness
@@ -354,6 +413,9 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 
 - [Calculadora de IMC](https://cubbbix.com/imc-calculator/) — Calculadora de IMC online gratis según la OMS. Calcula tu índice de masa corporal, peso ideal para mujer y hombre según estatura y edad, porcentaje de grasa corporal y rango de peso saludable.
 - [TDEE Calculator](https://cubbbix.com/tdee-calculator/) — Free online TDEE calculator & macronutrient planner. Calculate exact Total Daily Energy Expenditure, BMR, BMI, calorie deficits for fat loss, muscle gain surpluses, and zig-zag calorie cycling.
+- [Calorie & Macro Calculator](https://cubbbix.com/calorie-macro-calculator/) — Estimate daily calories with the Mifflin-St Jeor equation and split them into protein, carbs and fat. Editable activity, deficit and macro split.
+- [Medicine Timing Planner](https://cubbbix.com/medicine-timing-planner/) — Build a dose schedule from a first dose time and the interval on your label, with a taken checklist you can copy or print. No medical advice.
+- [Daily Water Intake Calculator](https://cubbbix.com/water-intake-calculator/) — Work out a daily water target from weight, climate and exercise, next to the National Academies reference intakes. Editable factors, glasses count.
 ---
 
 ## Home & Garden
@@ -410,6 +472,27 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 - [PNG to JXL Converter](https://cubbbix.com/png-to-jxl/) — Convert PNG images to JPEG XL (.jxl) online for free — keep transparency, slash file size. Private in-browser conversion, no uploads, no sign-up.
 - [TIFF to JXL Converter](https://cubbbix.com/tiff-to-jxl/) — Convert TIFF images to JPEG XL (.jxl) online for free — shrink huge lossless scans dramatically. Private in-browser conversion, no uploads.
 - [WebP to JXL Converter](https://cubbbix.com/webp-to-jxl/) — Convert WebP images to JPEG XL (.jxl) online for free. Private in-browser conversion with quality control — no uploads, no sign-up, no watermark.
+- [Batch Watermark](https://cubbbix.com/batch-watermark/) — Stamp text or a logo across many photos at once, with position, size, opacity and margin controls that scale with each photo. Download singly or as a ZIP.
+- [Carousel Splitter](https://cubbbix.com/carousel-splitter/) — Cut a wide panorama into swipeable carousel slides for Instagram and similar feeds. Edge-to-edge slices, numbered downloads, ZIP in posting order.
+- [JFIF to JPG Converter — Convert .jfif Files to JPG Free](https://cubbbix.com/jfif-to-jpg/) — Fix .jfif downloads that apps refuse to open: convert JFIF images to standard JPG in your browser — lossless rename or a clean re-encode. No uploads, no sign-up.
+- [JPEG to JPG Converter — Fix .jpeg to .jpg, Zero Quality Loss](https://cubbbix.com/jpeg-to-jpg/) — Convert JPEG to JPG free: rename .jpeg files to .jpg with the image bytes untouched (zero quality loss), or re-encode smaller. Runs in your browser, no uploads.
+- [Passport Photo Maker](https://cubbbix.com/passport-photo-maker/) — Crop a photo to US 2x2, Schengen 35x45, Saudi 40x60 and other ID sizes, with a head-height guide band and a 4x6 print sheet. All in your browser.
+- [PNG to SVG Converter — Trace PNG to Real Vector SVG Free](https://cubbbix.com/png-to-svg/) — Convert PNG images to SVG by actually tracing them into vector shapes in your browser — not a PNG wrapped in an SVG file. Best for logos, icons and flat artwork. No uploads.
+- [Screenshot Beautifier](https://cubbbix.com/screenshot-beautifier/) — Make screenshots post-ready: gradient backdrops, padding, rounded corners, soft shadows and an optional browser frame. Free, in your browser, no upload.
+- [Social Media Resizer](https://cubbbix.com/social-media-resizer/) — Resize one image to Instagram, Facebook, LinkedIn, X, YouTube, TikTok and Pinterest sizes in one click. Cover or contain, single downloads or ZIP.
+- [WebP to JPG Converter — Convert WebP to JPEG Free Online](https://cubbbix.com/webp-to-jpg/) — Convert WebP images to JPG free in your browser. Batch convert with a quality slider and ZIP download — no uploads, no sign-up, files never leave your device.
+---
+
+## Islamic Tools
+
+- [Morning and Evening Adhkar](https://cubbbix.com/daily-adhkar/) — Morning and evening adhkar with a tap counter: Ayat al-Kursi, the three Quls, Sayyid al-Istighfar and the 100-count dhikrs, in Arabic with transliteration and translation.
+- [Hajj and Umrah Guide](https://cubbbix.com/hajj-umrah-guide/) — Interactive Hajj and Umrah guide: rites in order for Tamattu, Qiran and Ifrad, the five miqat stations, a day by day Mina, Arafat and Muzdalifah plan, a checklist and an editable cost planner.
+- [Hisn al-Muslim Dua Browser](https://cubbbix.com/hisn-al-muslim/) — Browse Hisn al-Muslim duas by category: waking, sleep, morning, evening, prayer, eating, home, travel and more. Arabic, transliteration, translation and source on every dua, with a recitation tracker.
+- [Istikhara Dua](https://cubbbix.com/istikhara-dua/) — How to pray istikhara step by step: two voluntary rakahs, the full dua in Arabic with transliteration and translation (Sahih al-Bukhari 1162), and what the result looks like.
+- [Monthly Prayer Timetable](https://cubbbix.com/monthly-prayer-timetable/) — Build a full month of prayer times for any city on one printable sheet: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha. Print it or download the CSV.
+- [Prayer Times Calculator](https://cubbbix.com/prayer-times/) — Calculate prayer times for any city and date with Umm al-Qura, Muslim World League, ISNA, Egyptian, Karachi or Dubai methods. Fajr angle, Isha rule and Asr school are editable.
+- [Quran Khatma Planner](https://cubbbix.com/quran-khatma-planner/) — Plan a Quran khatma by pages: enter your start page and finish date, get pages per day, a day by day plan and juz milestones for the 604-page Madinah mushaf.
+
 ---
 
 ## Math Tools
@@ -479,12 +562,31 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 - [ICS File Generator — Create iCal Events Online Free](https://cubbbix.com/ics-file-generator/) — Create .ics calendar files for Google, Outlook, and Apple Calendar instantly. Free, no signup required, works in your browser.
 - [Kanban Board](https://cubbbix.com/kanban-board/) — A simple, snappy, and 100% private to-do / doing / done Kanban board in the browser with drag-and-drop and CSV export.
 - [Online Pomodoro Timer & Work Tracker — Free](https://cubbbix.com/pomodoro-timer/) — Instantly boost productivity with customizable focus sessions, break timers, and audio chimes. Free, minimal online Pomodoro clock. Start focus sessions now.
+- [Flashcard Maker](https://cubbbix.com/flashcard-maker/) — Make, study and flip digital flashcard decks in your browser: add cards, shuffle, mark known or still learning, and export or import decks as JSON.
+- [Online Notepad — Free Notes App, Auto-Save & Text Editor](https://cubbbix.com/online-notepad/) — Free online notepad to write, edit, and auto-save notes in your browser. Fast, private, works offline. Export to TXT, PDF, and Markdown. No login required.
+- [To-do Lists](https://cubbbix.com/todo-lists/) — Make fast checklists that stay private on your device: multiple lists, priorities, due dates, filters, and JSON export and import.
 
 ---
 
 ## Ramadan
 - [Calculate Islamic Zakat (2.5%) — Instant & Free](https://cubbbix.com/zakat-calculator/) — Instantly calculate your 2.5% Zakat obligation on gold, silver, savings, stocks, and net wealth based on current Nisab. Free, private Zakat calculator. Calculate Zakat accurately now.
 - [Find Qibla Direction Online — Instant Compass Tool](https://cubbbix.com/qibla-locator/) — Instantly find exact Kaaba Qibla direction from your current location using device GPS and compass. Free, precise online Qibla finder. Locate Qibla direction now.
+---
+
+## Saudi & Gulf Tools
+
+- [Early Loan Settlement Calculator — Saudi Arabia (SAMA Rules)](https://cubbbix.com/early-loan-settlement/) — Work out what settling a Saudi personal loan early really costs: remaining balance, the SAMA-capped settlement fee (next 3 months of profit on the declining balance), and the profit you save. Free, in your browser.
+- [Exit & Re-Entry Visa Fee Calculator — Saudi Visa Fees in SAR](https://cubbbix.com/exit-reentry-fee-calculator/) — Work out the Saudi exit re-entry visa fee before you open Absher: single SAR 200 for 2 months, multiple SAR 500 for 3 months, with per-person and whole-family totals.
+- [FAHES & Istimara Due Date Checker — Which One Has to Happen First & Renewal Rules](https://cubbbix.com/fahes-istimara-checker/) — Enter your istimara expiry and last FAHES pass date to see which Saudi vehicle document is due first, the exact due dates, and the correct renewal order (FAHES before istimara). Free, in your browser.
+- [Saudi IBAN Validator - Format & Bank Code Check](https://cubbbix.com/iban-validator/) — Validate a Saudi IBAN: 24-character format, MOD-97 checksum (ISO 13616), bank code lookup with bank name, and 4-character grouping.
+- [Iqama Renewal Cost Calculator - Saudi Fees & Who Pays](https://cubbbix.com/iqama-renewal-cost-calculator/) — Enter the renewal duration and dependents to get the full Saudi iqama renewal fee breakdown, split into employer-paid (Jawazat, Maktab Amal levy, licence) and employee-paid (dependent levy) totals.
+- [Saudi Electricity Bill Estimator - SEC Tiered Rates](https://cubbbix.com/saudi-electricity-bill/) — Estimate your Saudi Electricity Company bill: the 6,000 kWh tier split, meter fee and VAT shown line by line, for residential and commercial customers.
+- [ZATCA E-Invoice QR Code Reader - TLV Decoder](https://cubbbix.com/saudi-invoice-qr-reader/) — Decode the Base64 TLV string from a Saudi e-invoice QR code into seller name, VAT number, timestamp, invoice total and VAT, or build a TLV string for your own invoices.
+- [Saudi Labour Law Calculator — Overtime, Leave & Notice](https://cubbbix.com/saudi-labour-law-calculator/) — Work out Saudi overtime pay (Article 107), annual leave entitlement of 21 or 30 days (Article 109) and notice periods (Article 75). Every rate is shown and editable. General information, not legal advice.
+- [Saudi National Address Checker — Short Address (4+4 Code)](https://cubbbix.com/saudi-national-address-checker/) — Check a Saudi National Address short code before shipping: validates the 4-letter + 4-digit format, breaks down each part, and flags the mistakes that get parcels rejected.
+- [Saudi License Plate Converter — Arabic to Latin Letter Converter](https://cubbbix.com/saudi-plate-converter/) — Convert a Saudi number plate between Arabic and Latin scripts: the fixed 17-letter mapping, both numeral systems, and a character-by-character breakdown.
+- [Saudi Rent Increase & Renewal Rules Checker — Ejar Rules & Riyadh Freeze](https://cubbbix.com/saudi-rent-rules/) — Can your landlord raise your rent in Saudi Arabia? Check the Ejar rules and the Riyadh five-year rent freeze against your contract dates, city and rent to get a plain verdict with step-by-step reasoning.
+- [Weighted Admission Score Calculator - النسبة الموزونة](https://cubbbix.com/weighted-admission-score/) — Calculate your Saudi university weighted admission score (النسبة الموزونة) from high school, Qudurat and Tahsili with editable weights and KSU, KFUPM and humanities presets.
 
 ---
 
@@ -534,6 +636,8 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 - [Validate Structured Data & Schema JSON-LD — Free Tool](https://cubbbix.com/structured-data-check/) — Instantly test schema markup, JSON-LD, and Microdata for rich snippet errors against Google standards. Free online technical SEO auditor. Validate structured data now.
 
 - [Google Product Category List & Taxonomy Finder (with IDs)](https://cubbbix.com/google-product-category-list/) — Search, browse, and validate all 5,595 official Google Product Categories and IDs. Real-time sync with Google's live feed, smart AI product classifier, tree explorer, and instant CSV/TXT export for
+- [AI Agent Readiness Checker — WebMCP, llms.txt & GEO Site Audit](https://cubbbix.com/ai-agent-readiness-checker/) — Audit any page for AI-agent readiness: llms.txt, robots.txt crawler rules, structured data, landmarks and form signals. Scored to 100 with fix guidance.
+- [llms.txt Validator & Generator — Check and Create Your llms.txt](https://cubbbix.com/llms-txt-validator/) — Validate an llms.txt file against the format rules, or generate a draft from your sitemap.xml. Counts links, estimates tokens, checks absolute URLs.
 ---
 
 ## Sikhism
@@ -578,6 +682,17 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 
 - [Comma Adder Online](https://cubbbix.com/comma-adder/) — Online Comma Adder tool to insert commas after each line, add quotes, convert list to comma separated values (CSV), remove line breaks, and format text lists instantly.
 - [Letra Cursiva](https://cubbbix.com/es/letra-cursiva/) — Convierte texto normal a letra cursiva bonita al instante. 10 estilos de letras cursivas, fuentes caligráficas y góticas para copiar y pegar en Instagram, TikTok, WhatsApp y Facebook.
+- [Arabic Name in English Letters](https://cubbbix.com/arabic-name-to-english/) — See the common English spellings for Arabic names: Muhammad, Mohammed, Mohamed and more, with the warning that counts: use the spelling already on your passport or ID.
+- [Arabic Numerals Converter](https://cubbbix.com/arabic-numerals-converter/) — Convert Arabic numerals between Western digits (0-9), Eastern Arabic digits (٠-٩) and Persian digits (۰-۹) anywhere in your text, with separators converted too.
+- [Arabic Text Normalizer](https://cubbbix.com/arabic-text-normalizer/) — Normalize Arabic text for search: strip tashkeel, unify alefs, convert dotless yeh and teh marbuta, remove tatweel. The Lucene Arabic normalization rules, with a switch for each rule.
+- [Texto Invisible [ㅤ] — Copiar Espacio en Blanco (Free Fire, WhatsApp)](https://cubbbix.com/es/texto-invisible/) — Copia el espacio invisible U+3164 con 1 clic. Generador de caracteres vacíos para Free Fire, mensajes en blanco de WhatsApp, Discord, TikTok e Instagram.
+- [Franco-Arabic Converter](https://cubbbix.com/franco-arabic-converter/) — Convert Franco-Arabic (Arabizi, 3arabizi) into real Arabic script and back: 2 for hamza, 3 for ayn, 7 for haa, with the full digit mapping table and a warning about its limits.
+- [Invisible Character Finder](https://cubbbix.com/invisible-character-finder/) — Find hidden characters in pasted text: zero-width spaces, joiners, BOM, non-breaking spaces, soft hyphens and direction controls, with a cleaned copy.
+- [Invisible Text Generator [ㅤ] — Copy & Paste Blank Characters](https://cubbbix.com/invisible-text/) — Copy invisible characters (U+3164) with 1 click. Best blank space generator for Free Fire names, WhatsApp empty messages, Discord, Instagram, and TikTok.
+- [Language Detector](https://cubbbix.com/language-detector/) — Identify the language and script of any snippet of text: script detection from Unicode blocks plus common-word scoring for Latin, Cyrillic and Arabic scripts, with a confidence label.
+- [Paste Markdown](https://cubbbix.com/paste-markdown/) — Paste formatted text from Word, Google Docs or a web page and get clean Markdown: headings, bold, italic, lists, links, quotes, code blocks and tables, all in your browser.
+- [Readability Scorer](https://cubbbix.com/readability-scorer/) — Score your text with Flesch Reading Ease, Flesch-Kincaid Grade, Gunning Fog and SMOG, plus word, sentence and syllable counts and your longest sentences.
+- [Unicode Character Finder](https://cubbbix.com/unicode-character-finder/) — Find a character by name or code point, copy it with its HTML entity, and inspect pasted characters to see their exact code points.
 ---
 
 ## Travel Tools
@@ -658,6 +773,13 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 - [Stoper Online](https://cubbbix.com/stoper/) — Online stoper co do milisekundy liczy czas od kliknięcia przycisku Start. Umożliwia dodawanie międzyczasów (rundy), automatyczny zapis stanu po zamknięciu, dni, tryb pełnoekranowy oraz skróty
 - [Free online Swiss work certificate generator (Arbeitszeugnis / Certificat de travail). Compliant with Article 330a CO. Decode secret HR grades and download Word & PDF templates.](https://cubbbix.com/swiss-work-certificate/) — Free online Swiss work certificate generator (Arbeitszeugnis / Certificat de travail). Compliant with Article 330a CO. Decode secret HR grades and download Word & PDF templates.
 - [Vérification VIN Gratuite & Recherche Plaque d'Immatriculation](https://cubbbix.com/verification-vin-gratuit/) — Vérification VIN gratuite en ligne et décodeur de numéro de châssis en France et Europe. Vérifiez la marque, l'année modèle, l'homologation CE, le non-gage et préparez la vente de votre véhicule.
+- [AlBaik Menu Saudi Arabia — Prices in SAR, Full Menu & Tray Calculator](https://cubbbix.com/albaik-menu/) — Full AlBaik Saudi Arabia menu in English with October 2026 prices in Saudi riyals: broast chicken, Double Baik sandwiches, shrimp, sides, desserts and an interactive tray calculator.
+- [Menu Burger King Italia — Listino Prezzi, Calorie & Vassoio Nutrizionale](https://cubbbix.com/burger-king-menu/) — Listino prezzi aggiornato 2026, calorie ufficiali, allergeni certificati e calcolatore nutrizionale per tutti i ristoranti Burger King in Italia. Whopper, Italian Kings, Plant-Based e offerte.
+- [Coordinate Converter](https://cubbbix.com/coordinate-converter/) — Convert GPS coordinates between decimal degrees, degrees-minutes-seconds, UTM and MGRS on WGS84, in your browser. Nothing uploaded.
+- [Countdown Timer](https://cubbbix.com/countdown-timer/) — A live countdown timer to any future date, event or deadline, ticking down to the second in your browser. Nothing uploaded.
+- [Jollibee Menu Philippines — Prices, Full Menu & Tray Calculator](https://cubbbix.com/jollibee-menu/) — Full Jollibee Philippines menu with October 2026 prices in pesos: Chickenjoy, Yumburger, Jolly Spaghetti, Palabok, breakfast, desserts and family meals, plus an interactive tray calculator.
+- [Sound Level Meter](https://cubbbix.com/sound-level-meter/) — A live decibel meter using your device microphone, with an editable calibration offset and reference sound levels. Audio never leaves your device.
+- [Sunrise, Sunset & Golden Hour](https://cubbbix.com/sunrise-sunset-calculator/) — Sunrise, sunset, solar noon, day length, civil, nautical and astronomical twilight and golden hour for any place and date, calculated with the NOAA method.
 ---
 
 ## Engineering Blog
