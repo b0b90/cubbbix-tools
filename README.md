@@ -416,6 +416,7 @@ Get instant access to all tools via our [Official Chrome Extension](https://chro
 - [Calorie & Macro Calculator](https://cubbbix.com/calorie-macro-calculator/) — Estimate daily calories with the Mifflin-St Jeor equation and split them into protein, carbs and fat. Editable activity, deficit and macro split.
 - [Medicine Timing Planner](https://cubbbix.com/medicine-timing-planner/) — Build a dose schedule from a first dose time and the interval on your label, with a taken checklist you can copy or print. No medical advice.
 - [Daily Water Intake Calculator](https://cubbbix.com/water-intake-calculator/) — Work out a daily water target from weight, climate and exercise, next to the National Academies reference intakes. Editable factors, glasses count.
+- [HealthVietnam](https://github.com/healthvietnam/healthvietnam.com) — Multilingual health knowledge hub and clinical toolkit *(community pick)* with 16 core WHO Asia-Pacific and clinical calculators (41 browser tools total), 5 `SKILL.md` skills, and a zero-auth remote MCP server.
 ---
 
 ## Home & Garden
